@@ -29,7 +29,7 @@ Original Table being demonstrated :
                 ```
                 ```json
                     [{
-                        "ipaddress": "Thing1",
+                        "name": "Thing1",
                         "field2": "Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss",
                         "field1": "Braains"
                     }, {
