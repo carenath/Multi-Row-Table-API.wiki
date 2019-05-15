@@ -10,8 +10,8 @@ Original Table being demonstrated :
 
 * API Name : "**MultiRowTableHelper**"
     * Invocation : 
-        ```
-        javascript var myMRVS = new MultiRowTableHelper(RITMSysID, VarSetSysID);
+        ```javascript
+        var myMRVS = new MultiRowTableHelper(RITMSysID, VarSetSysID);
         ```
     * Methods : 
         * **getTableRows()**
@@ -24,9 +24,6 @@ Original Table being demonstrated :
                 gs.info(myMRVSRows[0].field1);
                 ```
             * Output :
-                ```
-                x_2353_multi_row_v:
-                ```
                 ```json
                     [{
                         "name": "Thing1",
@@ -39,7 +36,7 @@ Original Table being demonstrated :
                     }]
                 ```
                 ```
-                x_2353_multi_row_v: Braains
+                Braains
                 ```
         * **getTableColumns()**
             * Invocation :
@@ -49,14 +46,14 @@ Original Table being demonstrated :
             * Output :
                 * Array of Column Names :
                     ```
-                    x_2353_multi_row_v: name,field2,field1
+                    name,field2,field1
                     ```
         * **getTableSize()**
             * Invocation : 
                 ```javascript
-                    gs.info(myMRVS.getTableSize());
+                gs.info(myMRVS.getTableSize());
                 ```
             * Output : 
                 ```
-                x_2353_multi_row_v: 2
+                2
                 ```
