@@ -10,26 +10,53 @@ Original Table being demonstrated :
 
 * API Name : "**MultiRowTableHelper**"
     * Invocation : 
-        * `var myMRVS = new MultiRowTableHelper(RITMSysID, VarSetSysID);`
+        ```
+        javascript var myMRVS = new MultiRowTableHelper(RITMSysID, VarSetSysID);
+        ```
     * Methods : 
         * **getTableRows()**
             * Description :
                 * Collects and returns the table rows in a JSON Object.
             * Invocation :
-                * `var myMRVSRows = myMRVS.getTableRows();`
-                ` gs.info(JSON.stringify(myMRVSRows));`
-                ` gs.info(myMRVSRows[0].field1);`
+                ```javascript 
+                var myMRVSRows = myMRVS.getTableRows();
+                gs.info(JSON.stringify(myMRVSRows));
+                gs.info(myMRVSRows[0].field1);
+                ```
             * Output :
-                * `[{"ipaddress":"Thing1","field2":"Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss","field1":"Braains"},{"field1":"Graaiins....","name":"Thing2","field2":"Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"}]`
-                `x_2353_multi_row_v: Braains`
+                ```
+                x_2353_multi_row_v:
+                ```
+                ```json
+                    [{
+                        "ipaddress": "Thing1",
+                        "field2": "Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss",
+                        "field1": "Braains"
+                    }, {
+                        "field1": "Graaiins....",
+                        "name": "Thing2",
+                        "field2": "Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"
+                    }]
+                ```
+                ```
+                x_2353_multi_row_v: Braains
+                ```
         * **getTableColumns()**
             * Invocation :
-                * `gs.info(myMRVS.getTableColumns());`
+                ```javascript
+                gs.info(myMRVS.getTableColumns());
+                ```
             * Output :
                 * Array of Column Names :
-                * `x_2353_multi_row_v: name,field2,field1`
+                    ```
+                    x_2353_multi_row_v: name,field2,field1
+                    ```
         * **getTableSize()**
             * Invocation : 
-                * `gs.info(myMRVS.getTableSize());`
+                ```javascript
+                    gs.info(myMRVS.getTableSize());
+                ```
             * Output : 
-                * `x_2353_multi_row_v: 2`
+                ```
+                x_2353_multi_row_v: 2
+                ```
