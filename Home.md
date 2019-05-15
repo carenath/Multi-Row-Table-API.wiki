@@ -5,11 +5,11 @@ This project was created to provide an API to assist in parsing ServiceNow's new
 Original Table being demonstrated :
 
 
-* API Name : "MultiRowTableHelper"
+* API Name : "**MultiRowTableHelper**"
     * Invocation : 
         * `var myMRVS = new MultiRowTableHelper(RITMSysID, VarSetSysID);`
     * Methods : 
-        * getTableRows()
+        * **getTableRows()**
             * Description :
                 * Collects and returns the table rows in a JSON Object.
             * Invocation :
@@ -19,13 +19,13 @@ Original Table being demonstrated :
             * Output :
                 * `[{"ipaddress":"Thing1","field2":"Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss","field1":"Braains"},{"field1":"Graaiins....","ipaddress":"Thing2","field2":"Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"}]`
                 `x_2353_multi_row_v: Braains`
-        * getTableColumns()
+        * **getTableColumns()**
             * Invocation :
                 * `gs.info(myMRVS.getTableColumns());`
             * Output :
                 * Array of Column Names :
                 * `x_2353_multi_row_v: ipaddress,field2,field1`
-        * getTableSize()
+        * **getTableSize()**
             * Invocation : 
                 * `gs.info(myMRVS.getTableSize());`
             * Output : 
