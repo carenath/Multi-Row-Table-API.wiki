@@ -1,9 +1,12 @@
 Welcome to the Multi-Row-Table-API wiki!
 
-This project was created to provide an API to assist in parsing ServiceNow's new Multi-Row Variable Set tables.  The goal of this project was to create simple and quick means by which to iterate the contents of the new variable sets.  This API has been built using the scope app framework, as a result it will need to be deployed as such.
+This project was created to provide an API to assist in parsing ServiceNow's new Multi-Row Variable Set tables.  The goal of this project was to create simple and quick means by which to iterate the contents of the new variable sets.  While there are [out of box methods](https://docs.servicenow.com/bundle/london-application-development/page/script/server-scripting/concept/c_ScriptableServiceCatalogVariables.html) to parse the Multi-Row Variable Sets, this custom API has proven quicker for the purpose of coding automation which necessitates quick indexing of specific rows and columns.  This API has been built using the scope app framework, as a result it will need to be deployed as such.
+
 
 Original Table being demonstrated :
+[[/images/TableRows.PNG | Image of source table]]
 
+***
 
 * API Name : "**MultiRowTableHelper**"
     * Invocation : 
@@ -17,14 +20,14 @@ Original Table being demonstrated :
                 ` gs.info(JSON.stringify(myMRVSRows));`
                 ` gs.info(myMRVSRows[0].field1);`
             * Output :
-                * `[{"ipaddress":"Thing1","field2":"Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss","field1":"Braains"},{"field1":"Graaiins....","ipaddress":"Thing2","field2":"Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"}]`
+                * `[{"ipaddress":"Thing1","field2":"Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss","field1":"Braains"},{"field1":"Graaiins....","name":"Thing2","field2":"Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"}]`
                 `x_2353_multi_row_v: Braains`
         * **getTableColumns()**
             * Invocation :
                 * `gs.info(myMRVS.getTableColumns());`
             * Output :
                 * Array of Column Names :
-                * `x_2353_multi_row_v: ipaddress,field2,field1`
+                * `x_2353_multi_row_v: name,field2,field1`
         * **getTableSize()**
             * Invocation : 
                 * `gs.info(myMRVS.getTableSize());`
