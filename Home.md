@@ -1,0 +1,30 @@
+Welcome to the Multi-Row-Table-API wiki!
+
+This project was created to provide an API to assist in parsing ServiceNow's new Multi-Row Variable Set tables.  The goal of this project was to create simple and quick means by which to iterate the contents of the new variable sets.  This API has been built using the scope app framework, as a result it will need to be deployed as such.
+
+API Name : "MultiRowTableHelper"
+Invocation : 
+`var myMRVS = new MultiRowTableHelper(RITMSysID, VarSetSysID);`
+Methods : 
+getTableRows()
+Invocation :
+gs.info(myMRVS.getTableColumns());
+Output :
+JSON Array (displayed here as stringified) :
+[{"ipaddress":"Thing1","field2":"Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss","field1":"Braains"},{"field1":"Graaiins....","ipaddress":"Thing2","field2":"Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"}]
+getTableColumns()
+Invocation :
+gs.info(myMRVS.getTableColumns());
+Output :
+JSON Array (displayed here as stringified) :
+[{"ipaddress":"Thing1","field2":"Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss","field1":"Braains"},{"field1":"Graaiins....","ipaddress":"Thing2","field2":"Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"}]
+getTableSize()
+Invocation :
+gs.info(myMRVS.getTableSize());
+Output :
+getTableSize()
+Invocation : 
+gs.info(myMRVS.getTableRows());
+Output : 
+//Example in which a table contains only two rows :
+x_2353_multi_row_v: 2
