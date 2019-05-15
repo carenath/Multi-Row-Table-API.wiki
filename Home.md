@@ -1,6 +1,6 @@
 Welcome to the Multi-Row-Table-API wiki!
 
-This project was created to provide an API to assist in parsing ServiceNow's new Multi-Row Variable Set tables.  The goal of this project was to create simple and quick means by which to iterate the contents of the new variable sets.  While there are [out of box methods](https://docs.servicenow.com/bundle/london-application-development/page/script/server-scripting/concept/c_ScriptableServiceCatalogVariables.html#d1129386e133) to parse the Multi-Row Variable Sets, this custom API has proven quicker for the purpose of coding automation which necessitates quick indexing of specific rows and columns.  This API has been built using the scope app framework, as a result it will need to be deployed as such.
+This project was created to provide an API to assist in parsing ServiceNow's new Multi-Row Variable Set tables.  The goal of this project was to create simple and quick means by which to iterate the contents of the new variable sets.  While there are [out of box methods](https://docs.servicenow.com/bundle/london-application-development/page/script/server-scripting/concept/c_ScriptableServiceCatalogVariables.html#d1129386e133) to parse the Multi-Row Variable Sets, this custom API has proven quicker for the purpose of coding automation which necessitates quick indexing of specific rows and columns.  This API has been built using the scoped app framework, as a result it will need to be deployed as such.
 
 
 Original Table being demonstrated :
