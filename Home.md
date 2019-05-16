@@ -25,15 +25,15 @@ Original Table being demonstrated :
                 ```
             * Output :
                 ```yaml
-                    [{
-                        "name": "Thing1",
-                        "field2": "Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss",
-                        "field1": "Braains"
-                    }, {
-                        "field1": "Graaiins....",
-                        "name": "Thing2",
-                        "field2": "Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"
-                    }]
+                [{
+                    "name": "Thing1",
+                    "field2": "Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss",
+                    "field1": "Braains"
+                }, {
+                    "field1": "Graaiins....",
+                    "name": "Thing2",
+                    "field2": "Graaaaaaaaaaaaaaaaaiiiiiiiiiiiinnnnnnnnnssssssssss"
+                }]
                 ```
                 ```
                 Braains
