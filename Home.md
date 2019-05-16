@@ -39,6 +39,8 @@ Original Table being demonstrated :
                 Braains
                 ```
         * **getTableColumns()**
+            * Description :
+                * Collects and returns the tables columns.
             * Invocation :
                 ```javascript
                 gs.info(myMRVS.getTableColumns());
@@ -49,6 +51,8 @@ Original Table being demonstrated :
                     name,field2,field1
                     ```
         * **getTableSize()**
+            * Description :
+                * Returns the number of rows in the table.
             * Invocation : 
                 ```javascript
                 gs.info(myMRVS.getTableSize());
