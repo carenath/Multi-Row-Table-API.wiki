@@ -24,7 +24,7 @@ Original Table being demonstrated :
                 gs.info(myMRVSRows[0].field1);
                 ```
             * Output :
-                ```json
+                ```yaml
                     [{
                         "name": "Thing1",
                         "field2": "Braaaaaaaaaaaaaaiiiiiiiiiinnnnsss",
