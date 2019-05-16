@@ -11,7 +11,7 @@ Original Table being demonstrated :
 * API Name : "**MultiRowTableHelper**"
     * Invocation : 
         ```javascript
-        var myMRVS = new MultiRowTableHelper(RITMSysID, VarSetSysID);
+        var myMRVS = new x_2353_multi_row_v.MultiRowTableHelper(RITMSysID, VarSetSysID);
         ```
     * Methods : 
         * **getTableRows()**
